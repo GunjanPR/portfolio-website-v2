@@ -218,3 +218,12 @@ a, button, summary, .ev-row { touch-action: manipulation; -webkit-tap-highlight-
 @media (max-width: 639px) { .tools.frame { height: 420px; } }
 .ev-row[aria-selected="true"] .ev-sub { color: var(--u-text-2); }
 .hero__window > .ui-pause { z-index: 3; }
+.tools.frame { background: var(--p-surface); }
+
+/* the tool grid drawn as one SVG figure: tiles, the real logos, their names */
+.tools.frame { display: grid; place-items: center; background: var(--p-surface); }
+.tools__svg { width: min(100%, 528px); height: auto; }
+.tools__svg .tl { fill: #ffffff; stroke: rgb(0 0 0 / .08); }
+.tools__svg text { font: 500 13px var(--font-text); fill: var(--ink); }
+@media (max-width: 639px) { .tools.frame { height: auto; padding: var(--s-5); } }
+@media (max-width: 639px) { #toolkit .t-lead { display: block; } }
