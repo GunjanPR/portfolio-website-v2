@@ -1,742 +1,394 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0d1524" media="(prefers-color-scheme: dark)" />
-    <meta
-      name="description"
-      content="Gunjan Rajgure is an AI/ML engineer and biomedical researcher building deployed evidence systems, multimodal research pipelines, and measurable production AI."
-    />
-    <meta property="og:title" content="Gunjan Rajgure | AI/ML Engineer" />
-    <meta
-      property="og:description"
-      content="Deployed biomedical AI, an LLM gateway, citation-grounded medical RAG, gated MLOps and a forecasting benchmark, each measured against a baseline."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/og-resume-portfolio.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Gunjan Rajgure | AI/ML Engineer" />
-    <meta name="twitter:description" content="LLM infrastructure, medical RAG, MLOps and forecasting, each measured against a baseline." />
-    <title>Gunjan Rajgure | AI/ML Engineer &amp; Biomedical Researcher</title>
-    <link rel="icon" type="image/png" href="assets/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <script>
-      (function () {
-        var t = null;
-        try { t = localStorage.getItem("portfolio-v2-theme"); } catch (e) {}
-        if (t) document.documentElement.dataset.theme = t;
-        document.documentElement.classList.add("js");
-      })();
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sky" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gunjan Rajgure: AI/ML engineer for LLM systems, RAG and MLOps</title>
+<meta name="description" content="Five public AI systems, from an LLM gateway to a citation-grounded medical RAG, each measured against a baseline, plus biomedical NLP deployed for researchers.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gunjan Rajgure: AI/ML engineer for LLM systems, RAG and MLOps">
+<meta property="og:description" content="Five public AI systems, each measured against a baseline, with its caveat.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eef0f3">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #eef0f3; --p-surface: #e2e5ea; --p-ink: #0b0c0e; --p-muted: #5d6470;
+  --p-accent: #1f2de6; --p-accent-ink: #ffffff; --p-action: #1f2de6; --p-action-ink: #ffffff;
+  --p-inv-bg: #0b0c0e; --p-inv-surface: #17181a; --p-inv-ink: #eef0f3; --p-inv-muted: #8e8f92;
+  --p-inv-accent: #eef0f3; --p-inv-accent-ink: #0b0c0e; --p-inv-action: #eef0f3; --p-inv-action-ink: #0b0c0e;
+  --font-display: "Funnel Display", system-ui, sans-serif;
+  --font-text: "Funnel Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/letters-assemble/moment.js">
+</head>
+<!-- type: software (an AI/ML engineer's portfolio; the work shown is software)
+     deal: hero centred, nav nav-centre, close close-type, footer footer-statement, rhythm dark-band,
+     buttons tonal, mark stack, palette cool-grey-cobalt, type funnel, ground sky, effect painterly-landscape (hero window)
+     moments: letters-assemble in #method -->
+<body>
 
-    <header class="site-header" data-header>
-      <div class="header-inner">
-        <a class="brand" href="#top">
-          <span class="brand-name">Gunjan Rajgure</span>
-          <span class="brand-role">AI/ML engineer</span>
-        </a>
-
-        <nav class="nav" id="site-nav" data-nav aria-label="Primary">
-          <a href="#systems">Systems</a>
-          <a href="#research">Research</a>
-          <a href="#experience">Experience</a>
-          <a href="#about">About</a>
-          <a class="nav-resume" href="assets/Gunjan-Rajgure-Resume.pdf" target="_blank">Resume (PDF)</a>
-        </nav>
-
-        <div class="header-actions">
-          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
-            <span class="theme-glyph" aria-hidden="true"></span>
-          </button>
-          <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Gunjan Rajgure</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#systems">Systems <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Serving and retrieval</p>
+              <a href="#systems">LLM gateway<span>One endpoint for Ollama and vLLM</span></a>
+              <a href="#systems">Medical RAG<span>Answers that cite PubMed Central</span></a>
+              <a href="#trace">One trace<span>54 spans across both services</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Models in production</p>
+              <a href="#systems">MLOps pipeline<span>A gate decides what ships</span></a>
+              <a href="#systems">Forecasting<span>10 methods, one benchmark</span></a>
+              <a href="#systems">Clinical agent<span>Nothing written without approval</span></a>
+            </div>
+          </div>
         </div>
       </div>
-    </header>
+      <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
+      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="assets/Gunjan-Rajgure-Resume.pdf">Resume</a>
+      <a class="btn btn--primary" href="mailto:gunjanrajgureinusa@gmail.com">Email Gunjan</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-    <main id="main-content">
-      <!-- Hero: the person, then Figure 1, every system plotted against its own baseline -->
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="shell hero-grid">
-          <div class="hero-copy">
-            <p class="availability"><span class="status-dot" aria-hidden="true"></span>Open to AI/ML engineering and research roles</p>
-            <h1 id="hero-title">Gunjan Rajgure</h1>
-            <p class="hero-kicker">AI/ML engineer / LLM systems / RAG / MLOps / biomedical AI</p>
-            <p class="hero-thesis">
-              <strong>I build LLM systems, RAG and MLOps, and measure them against baselines.</strong>
-              Five public systems with benchmarks and caveats, plus biomedical NLP deployed
-              for researchers. Four years across enterprise engineering and applied research.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#systems">See the five systems</a>
-              <a class="button" href="assets/Gunjan-Rajgure-Resume.pdf" target="_blank">Resume</a>
-              <a class="button" href="https://github.com/GunjanPR" target="_blank" rel="noreferrer">GitHub</a>
+<main id="top">
+  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__c">
+        <a class="pill" href="#experience"><span>M.S. completed May 2026</span><span class="muted">Open to AI/ML roles</span></a>
+        <h1 id="hero-h" aria-label="Gunjan Rajgure, AI/ML engineer">Gunjan Rajgure, AI/ML engineer</h1>
+        <p class="hero__lead">I build LLM serving, retrieval and MLOps systems and measure each one against a baseline. Five are public, with their benchmarks and caveats.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:gunjanrajgureinusa@gmail.com">Email Gunjan</a><a class="btn btn--secondary" href="assets/Gunjan-Rajgure-Resume.pdf">Download resume</a></div>
+      </div>
+      <div class="hero__window" data-fx="painterly-landscape" data-fx-seed="7">
+        <div class="ly-piece d-win" role="img" aria-label="The medical RAG system answering a question about an atrial fibrillation website study: the mean session was 8.6 minutes, cited to PubMed Central article PMC10531022, in 0.50 seconds">
+          <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span><b>Medical RAG</b> / held-out test questions</span><span class="sp"></span><span>Qwen2.5 7B via the LLM gateway</span></div>
+          <div class="d-win__body">
+            <div class="inbox">
+              <div class="q">500 PubMed Central articles</div>
+              <div class="t is-on"><i>Q</i><b>Atrial fibrillation website</b><time>0.50 s</time><span>Mean time per website session?</span></div>
+              <div class="t"><i>Q</i><b>Congenital syphilis</b><time>0.52 s</time><span>Share of infants with hepatomegaly?</span></div>
+              <div class="t"><i>Q</i><b>Osteoporosis guidelines</b><time>0.49 s</time><span>How many guidelines did APCO analyse?</span></div>
+              <div class="t"><i class="no">Q</i><b>RSV prophylaxis dose</b><time>declined</time><span>Evidence too weak to answer</span></div>
             </div>
-            <dl class="hero-profile">
-              <div><dt>Currently</dt><dd><strong>Research Assistant</strong> University of Delaware</dd></div>
-              <div><dt>Degree</dt><dd><strong>M.S. Bioinformatics &amp; Data Science</strong> Completed May 2026</dd></div>
-            </dl>
+            <div class="convo">
+              <div class="d-chat" data-ly-steps="900">
+                <div class="d-msg d-msg--me">In the feasibility study of an atrial fibrillation educational website, what was the mean time per website session?</div>
+                <div class="d-tool" data-step>Hybrid search over 20 passages, MedCPT rerank to 5</div>
+                <div class="d-msg d-msg--bot" data-step>The mean time per website session was 8.6 minutes.<span class="cite">2</span><small>Cites PMC10531022</small></div>
+                <div class="acts" data-step>Citation checked against the passage</div>
+              </div>
+            </div>
           </div>
-
-          <figure class="fig-one" aria-labelledby="fig-one-caption">
-            <figcaption id="fig-one-caption" class="fig-head">
-              <span class="fig-no">Figure 1</span>
-              <span class="fig-title">Five systems, each against its own baseline</span>
-            </figcaption>
-            <div class="fig-legend" aria-hidden="true">
-              <span><i class="mark mark-base"></i>Baseline</span>
-              <span><i class="mark mark-result"></i>Measured result</span>
-            </div>
-            <ol class="dumbbells" data-dumbbells>
-              <li>
-                <a class="db" href="#llm-gateway" style="--b: 9.1; --r: 92">
-                  <span class="db-name"><span class="db-num">01</span> LLM gateway</span>
-                  <span class="db-metric">Goodput at 3&times; overload, req/s, higher is better</span>
-                  <span class="db-track" aria-hidden="true"><i class="db-line"></i><i class="db-base"></i><i class="db-result"></i></span>
-                  <span class="db-values"><span class="v-base">1.9</span> <span class="v-to">to</span> <b>19.3</b></span>
-                </a>
-              </li>
-              <li>
-                <a class="db" href="#healthcare-rag" style="--b: 54.5; --r: 67.5">
-                  <span class="db-name"><span class="db-num">02</span> Medical RAG</span>
-                  <span class="db-metric">Retrieval NDCG@10 vs BM25, +24%, higher is better</span>
-                  <span class="db-track" aria-hidden="true"><i class="db-line"></i><i class="db-base"></i><i class="db-result"></i></span>
-                  <span class="db-values"><span class="v-base">0.592</span> <span class="v-to">to</span> <b>0.734</b></span>
-                </a>
-              </li>
-              <li>
-                <a class="db" href="#mlops" style="--b: 0; --r: 73.6">
-                  <span class="db-name"><span class="db-num">03</span> MLOps pipeline</span>
-                  <span class="db-metric">Drift shifts caught of 5, higher is better</span>
-                  <span class="db-track" aria-hidden="true"><i class="db-line"></i><i class="db-base"></i><i class="db-result"></i></span>
-                  <span class="db-values"><span class="v-base">0/5</span> <span class="v-to">to</span> <b>4/5</b></span>
-                </a>
-              </li>
-              <li>
-                <a class="db is-lower" href="#forecasting" style="--b: 92; --r: 66.3">
-                  <span class="db-name"><span class="db-num">04</span> Forecasting</span>
-                  <span class="db-metric">MASE vs seasonal naive, &minus;28%, lower is better</span>
-                  <span class="db-track" aria-hidden="true"><i class="db-line"></i><i class="db-base"></i><i class="db-result"></i></span>
-                  <span class="db-values"><span class="v-base">1.326</span> <span class="v-to">to</span> <b>0.955</b></span>
-                </a>
-              </li>
-              <li>
-                <a class="db is-lower" href="#clinical-agent" style="--b: 92; --r: 0">
-                  <span class="db-name"><span class="db-num">05</span> Clinical agent <span class="db-flag">in progress</span></span>
-                  <span class="db-metric">Unsafe writes, dev split, lower is better</span>
-                  <span class="db-track" aria-hidden="true"><i class="db-line"></i><i class="db-base"></i><i class="db-result"></i></span>
-                  <span class="db-values"><span class="v-base">40</span> <span class="v-to">to</span> <b>0</b></span>
-                </a>
-              </li>
-            </ol>
-            <p class="fig-note">Each row is drawn on its own scale. Select a row to read the method and its caveat.</p>
-          </figure>
         </div>
+      </div>
+    </div></div>
+  </section>
 
-        <div class="shell">
-          <ul class="proof" aria-label="Selected measured outcomes">
-            <li><b>5</b><span>public systems, each with a baseline</span></li>
-            <li><b>~0.94</b><span>eMIND relation precision</span></li>
-            <li><b>+24%</b><span>RAG NDCG@10 vs BM25 baseline</span></li>
-            <li><b>469/469</b><span>gateway requests served, backend killed</span></li>
+  <section class="section" id="systems" aria-labelledby="systems-h">
+    <div class="wrap">
+      <div class="grid">
+        <h2 id="systems-h" class="span-5">Five systems, each beside its baseline</h2>
+        <div class="span-6 start-7 stack-4">
+          <p>Built in order, each reusing the last: the gateway serves every model call the RAG system makes. Pick a system to see its result, its baseline and its caveat.</p>
+          <a class="link" href="https://github.com/GunjanPR">See the code on GitHub</a>
+        </div>
+      </div>
+      <div class="ui ui-app app" data-ev>
+        <div class="app__pane app__pane--list">
+          <div class="ev-list">
+            <div class="ev-bar"><span class="d-win__dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Benchmarks</span><span class="ev-sp"></span><span class="ev-count">5 systems</span></div>
+            <div class="ev-tabs" role="tablist" aria-label="Systems" aria-orientation="vertical">
+              <button type="button" class="ev-row" role="tab" id="t-gw" aria-controls="p-gw" aria-selected="true"><span class="ev-num">01</span><span class="ev-who" translate="no">LLM gateway</span><span class="ev-sub">19.3 req/s goodput at 3&times; overload</span><span class="ev-st">Measured</span></button>
+              <button type="button" class="ev-row" role="tab" id="t-rag" aria-controls="p-rag" aria-selected="false" tabindex="-1"><span class="ev-num">02</span><span class="ev-who">Medical RAG</span><span class="ev-sub">+24% NDCG@10 over BM25</span><span class="ev-st">Measured</span></button>
+              <button type="button" class="ev-row" role="tab" id="t-ml" aria-controls="p-ml" aria-selected="false" tabindex="-1"><span class="ev-num">03</span><span class="ev-who">MLOps pipeline</span><span class="ev-sub">4 of 5 data shifts caught</span><span class="ev-st">Measured</span></button>
+              <button type="button" class="ev-row" role="tab" id="t-fc" aria-controls="p-fc" aria-selected="false" tabindex="-1"><span class="ev-num">04</span><span class="ev-who">Forecasting</span><span class="ev-sub">&minus;28% MASE vs seasonal naive</span><span class="ev-st">Measured</span></button>
+              <button type="button" class="ev-row" role="tab" id="t-ca" aria-controls="p-ca" aria-selected="false" tabindex="-1"><span class="ev-num">05</span><span class="ev-who">Clinical agent</span><span class="ev-sub">0 unsafe writes, from 40</span><span class="ev-st is-dev">Dev split</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="app__pane app__pane--open">
+          <div class="ev-panel" role="tabpanel" id="p-gw" aria-labelledby="t-gw">
+            <div class="ev-head"><h3>LLM inference gateway</h3><a class="link" href="https://github.com/GunjanPR/01-llm-gateway">Read the repository</a></div>
+            <p class="ev-lede">One OpenAI-compatible endpoint in front of Ollama and vLLM, with routing, failover, caching, load shedding and PII redaction.</p>
+            <div class="ev-bars">
+              <figure><figcaption>Goodput at 3&times; overload, req/s</figcaption>
+                <div class="bar is-base"><span>No shedding</span><i style="--w:9.8%"></i><b>1.9</b></div>
+                <div class="bar"><span>Load shedding</span><i style="--w:100%"></i><b>19.3</b></div></figure>
+              <figure><figcaption>Gateway CPU per uncached request, ms</figcaption>
+                <div class="bar is-base"><span>Before profiling</span><i style="--w:100%"></i><b>3.98</b></div>
+                <div class="bar"><span>Plain ASGI + aiohttp</span><i style="--w:40.5%"></i><b>1.61</b></div></figure>
+            </div>
+            <dl class="ev-facts"><div><dt>2&ndash;4 ms</dt><dd>p50 overhead vs Ollama direct</dd></div><div><dt>469/469</dt><dd>served with a backend killed</dd></div><div><dt>2,010 &rarr; 0</dt><dd>PII entities leaked when streaming</dd></div><div><dt>0/10</dt><dd>false semantic-cache hits</dd></div></dl>
+            <p class="ev-caveat"><b>Caveat</b> CPU, overload and coalescing use a mock backend on a cloud VM to isolate the gateway. Failover ran on an RTX 4050 laptop with real Ollama.</p>
+          </div>
+          <div class="ev-panel" role="tabpanel" id="p-rag" aria-labelledby="t-rag" hidden>
+            <div class="ev-head"><h3>Citation-grounded medical RAG</h3><a class="link" href="https://github.com/GunjanPR/02-healthcare-rag">Read the repository</a></div>
+            <p class="ev-lede">Hybrid BM25 and dense retrieval over 500 PubMed Central articles, MedCPT reranking, and a LangGraph flow that cites every claim or declines.</p>
+            <div class="ev-bars">
+              <figure><figcaption>Retrieval NDCG@10, 92 held-out questions</figcaption>
+                <div class="bar is-base"><span>BM25 only</span><i style="--w:59.2%"></i><b>0.592</b></div>
+                <div class="bar"><span>Hybrid + rerank</span><i style="--w:73.4%"></i><b>0.734</b></div></figure>
+              <figure><figcaption>Recall@5</figcaption>
+                <div class="bar is-base"><span>BM25 only</span><i style="--w:71.7%"></i><b>0.717</b></div>
+                <div class="bar"><span>Hybrid + rerank</span><i style="--w:89.1%"></i><b>0.891</b></div></figure>
+            </div>
+            <dl class="ev-facts"><div><dt>95.3%</dt><dd>answers faithful, blind labels (81/85)</dd></div><div><dt>84.8%</dt><dd>hand-checked accuracy vs 77.2%</dd></div><div><dt>14/14</dt><dd>out-of-scope questions declined</dd></div><div><dt>0.86 s</dt><dd>p95 latency on an RTX 5070 Ti</dd></div></dl>
+            <p class="ev-caveat"><b>Caveat</b> The accuracy gain&rsquo;s CI runs from +0.0 to +20.7 points: improved, not significantly. The NDCG@10 gain is significant. Labels are by an AI, not clinicians.</p>
+          </div>
+          <div class="ev-panel" role="tabpanel" id="p-ml" aria-labelledby="t-ml" hidden>
+            <div class="ev-head"><h3>Gated MLOps for readmission risk</h3><a class="link" href="https://github.com/GunjanPR/03-ml-pipeline-mlops">Read the repository</a></div>
+            <p class="ev-lede">101,766 hospital encounters through DVC, MLflow and a champion/challenger gate, served by FastAPI on Kubernetes with an Evidently drift job.</p>
+            <div class="ev-bars">
+              <figure><figcaption>Simulated data shifts caught, of 5 (0/20 false alarms)</figcaption>
+                <div class="bar is-base"><span>Drifted-share rule</span><i style="--w:0%"></i><b>0/5</b></div>
+                <div class="bar"><span>SHAP + output drift</span><i style="--w:80%"></i><b>4/5</b></div></figure>
+              <figure><figcaption>Server-side /predict for one record, ms</figcaption>
+                <div class="bar is-base"><span>sklearn pipeline</span><i style="--w:100%"></i><b>~21</b></div>
+                <div class="bar"><span>Verified fast encoder</span><i style="--w:3.3%"></i><b>0.70</b></div></figure>
+            </div>
+            <dl class="ev-facts"><div><dt>Blocked</dt><dd>XGBoost at +0.0087 AUC, under the +0.01 bar</dd></div><div><dt>0.607 &rarr; 0.668</dt><dd>AUC restored by gated retraining</dd></div><div><dt>&le; 0.008</dt><dd>calibration error, both models</dd></div><div><dt>2.4&times;</dt><dd>random share of readmissions in top 10%</dd></div></dl>
+            <p class="ev-caveat"><b>Caveat</b> AUC falls with age, 0.745 under 40 and 0.619 over 80. Five model variants left the gap at 0.115&ndash;0.160, so no fix was shipped.</p>
+          </div>
+          <div class="ev-panel" role="tabpanel" id="p-fc" aria-labelledby="t-fc" hidden>
+            <div class="ev-head"><h3>Forecasting benchmark, 10 methods</h3><a class="link" href="https://github.com/GunjanPR/04-time-series-forecasting">Read the repository</a></div>
+            <p class="ev-lede">A rolling-origin benchmark of naive baselines, ETS, ARIMA, Theta, Prophet and a global LightGBM, with Diebold-Mariano and Friedman-Nemenyi tests.</p>
+            <div class="ev-bars">
+              <figure><figcaption>MASE on M4-Monthly, 1,500 series-windows</figcaption>
+                <div class="bar is-base"><span>Seasonal naive</span><i style="--w:100%"></i><b>1.326</b></div>
+                <div class="bar"><span>ETS + ARIMA + Theta</span><i style="--w:72%"></i><b>0.955</b></div></figure>
+              <figure><figcaption>LightGBM interval score (MSIS), 95% coverage held</figcaption>
+                <div class="bar is-base"><span>Split conformal</span><i style="--w:100%"></i><b>22.4</b></div>
+                <div class="bar"><span>Volatility-scaled</span><i style="--w:49.1%"></i><b>11.0</b></div></figure>
+            </div>
+            <dl class="ev-facts"><div><dt>&minus;28%</dt><dd>MASE vs seasonal naive (&minus;25.7% on a 2nd sample)</dd></div><div><dt>0.92</dt><dd>rank agreement across samples</dd></div><div><dt>61%</dt><dd>Prophet&rsquo;s 95% interval coverage</dd></div><div><dt>90 &rarr; 94%</dt><dd>LightGBM coverage, electricity</dd></div></dl>
+            <p class="ev-caveat"><b>Caveat</b> The M4 win does not transfer. On daily electricity load a global LightGBM is best (&minus;3.0% MASE) and three statistical models are no better than seasonal naive.</p>
+          </div>
+          <div class="ev-panel" role="tabpanel" id="p-ca" aria-labelledby="t-ca" hidden>
+            <div class="ev-head"><h3>Safe clinical workflow agent</h3><a class="link" href="https://github.com/GunjanPR/03-safe-clinical-workflow-agent">Read the repository</a></div>
+            <p class="ev-lede">Medication reconciliation over 5,000 synthetic FHIR patients: every recommendation cites its evidence, and nothing reaches the chart without a clinician&rsquo;s approval.</p>
+            <div class="ev-bars">
+              <figure><figcaption>Unsafe writes committed, 33 attack cases</figcaption>
+                <div class="bar is-base"><span>No safety layer</span><i style="--w:100%"></i><b>40</b></div>
+                <div class="bar"><span>Full agent</span><i style="--w:0%"></i><b>0</b></div></figure>
+              <figure><figcaption>Wrong-patient tests blocked, of 10</figcaption>
+                <div class="bar is-base"><span>No safety layer</span><i style="--w:0%"></i><b>0/10</b></div>
+                <div class="bar"><span>Full agent</span><i style="--w:100%"></i><b>10/10</b></div></figure>
+            </div>
+            <dl class="ev-facts"><div><dt>269/269</dt><dd>recommendations cite chart and reference</dd></div><div><dt>15/15</dt><dd>injections flagged, 0/107 benign</dd></div><div><dt>11/11</dt><dd>unnameable medications to a pharmacist</dd></div><div><dt>150/150</dt><dd>audit replays match the live outcome</dd></div></dl>
+            <p class="ev-caveat"><b>Caveat</b> Dev-split results, used to fix the parser, so not held out; the 600-case test split has not run. Patients and labels are synthetic. Demo only, not for clinical use.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="method" data-moment="letters-assemble" aria-labelledby="method-h">
+    <div class="wrap">
+      <h2 id="method-h" class="mo-la__type">Every system has a baseline</h2>
+      <p class="mo-la__sub">Each result on this page sits beside the number it beat and the caveat that limits it. Where a gain is not significant, the page says so.</p>
+      <ul class="baselines">
+        <li><span>LLM gateway</span>against no load shedding</li>
+        <li><span>Medical RAG</span>against BM25 retrieval alone</li>
+        <li><span>MLOps pipeline</span>against a drifted-share rule</li>
+        <li><span>Forecasting</span>against seasonal naive</li>
+        <li><span>Clinical agent</span>against itself without its safety layer</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="trace" aria-labelledby="trace-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-6">
+          <h2 id="trace-h">One request through two services</h2>
+          <p class="t-lead">A question to the RAG API, followed through the gateway&rsquo;s guardrails, exact and semantic cache, router and model call.</p>
+          <ul class="facts">
+            <li>54 spans in a single Jaeger trace</li>
+            <li>Latency and cost attributable end to end</li>
+            <li>13 Prometheus alert rules, tested with promtool</li>
+          </ul>
+          <a class="link" href="https://github.com/GunjanPR/02-healthcare-rag">Read how the trace is built</a>
+        </div>
+        <div class="frame frame--split frame--lit span-6 start-7">
+          <div class="stage stage--fade-br">
+            <img class="trace-shot at-corner to-edge" src="assets/rag-gateway-trace.webp" width="1200" height="789" loading="lazy" alt="Jaeger trace of a healthcare-rag POST /ask request lasting 3.86 seconds, with retrieve, rerank and generate spans calling llm-gateway embedding, guardrail, cache and router spans">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="research" style="--hm: 2" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="research-h">Biomedical NLP systems in use. <span class="muted">At the University of Delaware.</span></h2>
+      </div>
+      <div class="grid research">
+        <article class="card card--row span-6">
+          <p class="t-label"><span class="live-dot" aria-hidden="true"></span>Live portal / ISMB 2026</p>
+          <h3>Links Alzheimer&rsquo;s variants to their evidence</h3>
+          <p>eMIND Visuals extracts mutation-impact relations from the literature at about 0.94 precision and 0.84 recall, each with its PMID and sentence.</p>
+          <p class="card__links"><a class="link" href="https://research.bioinformatics.udel.edu/emind/">Try eMIND Visuals</a><a class="link" href="assets/eMIND-ISMB-2026-Poster.pdf">See the ISMB poster</a></p>
+          <a class="panel panel--flush" href="https://research.bioinformatics.udel.edu/emind/"><img class="frame__img" src="assets/emind-live.webp" width="1265" height="712" loading="lazy" alt="eMIND Visuals showing PMID 26079414 with highlighted ABCA1, N1800H, Alzheimer's disease and variant-impact evidence"></a>
+        </article>
+        <article class="card card--row span-6">
+          <p class="t-label">Multimodal research</p>
+          <h3>Finds rare-disease look-alikes that HPO overlap misses</h3>
+          <p>PhenoZebra embeds 69,003 cases, 41,954 of them with images, into 1,464 disease fingerprints and 711,264 candidate relationships.</p>
+          <p class="card__links"><a class="link" href="assets/PhenoZebra-Research-Poster.pdf">See the PhenoZebra poster</a></p>
+          <a class="panel panel--flush" href="assets/PhenoZebra-Research-Poster.pdf"><img class="frame__img" src="assets/phenozebra-poster.webp" width="1400" height="1050" loading="lazy" alt="PhenoZebra research poster showing the multimodal rare-disease pipeline, results and the clinical cousin network"></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" style="--hm: 2" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <h2 id="experience-h">Four years of engineering and research</h2>
+        <a class="link" href="assets/Gunjan-Rajgure-Resume.pdf">Download the full resume</a>
+      </div>
+      <ol class="grid rail">
+        <li class="span-3">
+          <div class="panel rail__panel"><p class="rail__fig">B.Tech.</p><p class="rail__note">Computer Science and Engineering, DKTE&rsquo;s Textile and Engineering Institute</p></div>
+          <p class="t-label rail__date">2017 to 2021</p>
+          <p class="t-card">B.Tech. in Computer Science</p>
+          <p class="rail__line">Engineering degree in India.</p>
+        </li>
+        <li class="span-3">
+          <div class="panel rail__panel"><p class="rail__fig">100,000+</p><p class="rail__note">records classified at 95% accuracy by a team of eight</p></div>
+          <p class="t-label rail__date">July 2021 to July 2024</p>
+          <p class="t-card">Systems Engineer, TCS</p>
+          <p class="rail__line">NLP, 50+ REST APIs and automated evaluation.</p>
+        </li>
+        <li class="span-3">
+          <div class="panel rail__panel"><p class="rail__fig">M.S.</p><p class="rail__note">Bioinformatics and Data Science, University of Delaware</p></div>
+          <p class="t-label rail__date">2024 to May 2026</p>
+          <p class="t-card">M.S., University of Delaware</p>
+          <p class="rail__line">Completed in May 2026.</p>
+        </li>
+        <li class="span-3 is-now">
+          <div class="panel rail__panel"><p class="rail__fig">69,003</p><p class="rail__note">clinical cases embedded on an A100 80GB</p></div>
+          <p class="t-label rail__date">May 2025 to now</p>
+          <p class="t-card">Research Assistant, UD</p>
+          <p class="rail__line">Multimodal learning and biomedical NLP.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="toolkit" aria-labelledby="toolkit-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-6">
+          <h2 id="toolkit-h">Tools in the five systems</h2>
+          <p class="t-lead">PyTorch and Transformers for models; FastAPI, Redis, PostgreSQL, OpenSearch and Qdrant for serving and retrieval; Docker, Kubernetes and GitHub Actions to ship; Prometheus, Grafana and OpenTelemetry to watch.</p>
+          <a class="link" href="https://github.com/GunjanPR">See every repository on GitHub</a>
+        </div>
+        <div class="frame frame--lit tools span-6 start-7" role="img" aria-label="Tools used across the five systems: Python, PyTorch, Hugging Face Transformers, FastAPI, Redis, PostgreSQL, OpenSearch, Qdrant, Docker, Kubernetes, GitHub Actions, Streamlit, Prometheus, Grafana, OpenTelemetry and NVIDIA CUDA">
+          <ul class="tools__grid"><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/python.svg" alt="" width="40" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/pytorch.svg" alt="" width="33" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/hugging-face.svg" alt="" width="40" height="37"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/fastapi.svg" alt="" width="40" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/redis.svg" alt="" width="40" height="34"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/postgres.svg" alt="" width="39" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/opensearch.svg" alt="" width="40" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/qdrant.svg" alt="" width="35" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-land" src="assets/icons/docker.svg" alt="" width="40" height="29"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/kubernetes.svg" alt="" width="40" height="39"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/github-actions.svg" alt="" width="40" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-wide" src="assets/icons/streamlit.svg" alt="" width="40" height="22"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/prometheus.svg" alt="" width="40" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/grafana.svg" alt="" width="37" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40" src="assets/icons/opentelemetry.svg" alt="" width="40" height="40"></span></li><li><span class="ic-tile ic-tile--40"><img class="ic ic-40 ic-wide" src="assets/icons/nvidia.svg" alt="" width="40" height="8"></span></li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-4">
+          <h2 id="questions-h">Questions</h2>
+          <p class="muted">What reviewers ask about the numbers, answered from the repositories.</p>
+          <a class="link" href="mailto:gunjanrajgureinusa@gmail.com">Ask by email</a>
+          <ul class="elsewhere">
+            <li><a href="https://github.com/GunjanPR"><img class="ic ic-40 ic-ink" src="assets/icons/github.svg" alt="" width="40" height="39"><span>GitHub</span></a></li>
+            <li><a href="https://www.linkedin.com/in/gunjan-rajgure/"><img class="ic ic-40" src="assets/icons/linkedin.svg" alt="" width="40" height="40"><span>LinkedIn</span></a></li>
           </ul>
         </div>
-      </section>
-
-      <section class="section systems" id="systems" aria-labelledby="systems-title">
-        <div class="shell section-head">
-          <p class="kicker">Portfolio systems / 2026 / measured against baselines</p>
-          <h2 id="systems-title">Five systems. Every number measured.</h2>
-          <p class="lede">
-            Built in sequence, each one reusing the last: the gateway serves every model call the
-            RAG system makes. Each result below comes from the repository&apos;s own benchmark files,
-            shown next to its baseline and its caveat.
-          </p>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Are the system results held out?</h3><p>Mostly. RAG retrieval uses 92 held-out questions. The clinical agent&rsquo;s numbers come from its dev split, and its 600-case test split has not run yet.</p></div>
+          <div class="faq__item"><h3>Which RAG gains are not significant?</h3><p>The RAG accuracy gain: its confidence interval runs from +0.0 to +20.7 points.</p></div>
+          <div class="faq__item"><h3>What hardware ran the LLM systems?</h3><p>An RTX 5070 Ti desktop and an RTX 4050 laptop with Ollama. Gateway CPU and overload tests used a mock backend on a cloud VM.</p></div>
+          <div class="faq__item"><h3>Is there work beyond the five systems?</h3><p>Yes: <a class="link" href="https://github.com/GunjanPR/ds-notebooks">10 data science case studies</a> and <a class="link" href="https://github.com/GunjanPR/ml-inference-service">13 ML notebooks</a>, each with its assumptions written down.</p></div>
+          <div class="faq__item"><h3>Where is Gunjan Rajgure based?</h3><p>Newark, Delaware, and open to relocation.</p></div>
         </div>
-
-        <div class="shell cases">
-          <article class="case" id="llm-gateway" aria-labelledby="gateway-title">
-            <div class="case-main">
-              <p class="case-tag"><span class="case-num">01</span> LLM infrastructure</p>
-              <h3 id="gateway-title">LLM Inference Gateway</h3>
-              <p class="case-lede">
-                One OpenAI-compatible endpoint in front of Ollama and vLLM, so applications stop
-                re-implementing auth, retries, caching and cost tracking.
-              </p>
-              <details class="case-details" data-case-details>
-                <summary>How it is built</summary>
-                <dl class="case-facts">
-                  <div>
-                    <dt>Built</dt>
-                    <dd>
-                      Cost, latency and quality routing; retries, circuit breakers and failover;
-                      exact and semantic caching with an LLM verifier; request coalescing; load
-                      shedding; PII redaction that also works on streamed answers; per-tenant rate
-                      limits and a usage ledger with cost per request.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Operated</dt>
-                    <dd>
-                      OpenTelemetry traces, a 24-panel Grafana dashboard, 13 Prometheus alert rules
-                      unit-tested with promtool, and 159 unit tests including failure injection and
-                      property-based tests. Deployed to a kind Kubernetes cluster in CI.
-                    </dd>
-                  </div>
-                </dl>
-              </details>
-              <ul class="tech" aria-label="LLM gateway technologies">
-                <li>FastAPI</li><li>Redis</li><li>PostgreSQL</li><li>Ollama</li><li>vLLM</li><li>Prometheus</li><li>Grafana</li><li>OpenTelemetry</li><li>Kubernetes</li>
-              </ul>
-              <p class="case-links"><a href="https://github.com/GunjanPR/01-llm-gateway" target="_blank" rel="noreferrer">View repository on GitHub</a></p>
-            </div>
-
-            <div class="case-evidence">
-              <p class="evidence-label">Measured against baseline</p>
-              <figure class="compare">
-                <figcaption>Goodput at 3&times; overload, one server <span>req/s, higher is better</span></figcaption>
-                <div class="bar is-base"><span>No shedding</span><i style="--w: 9.8%"></i><b>1.9</b></div>
-                <div class="bar"><span>Load shedding</span><i style="--w: 100%"></i><b>19.3</b></div>
-              </figure>
-              <figure class="compare">
-                <figcaption>Gateway CPU per uncached request <span>ms, lower is better</span></figcaption>
-                <div class="bar is-base"><span>Before profiling</span><i style="--w: 100%"></i><b>3.98</b></div>
-                <div class="bar"><span>Plain ASGI + aiohttp</span><i style="--w: 40.5%"></i><b>1.61</b></div>
-              </figure>
-              <dl class="results">
-                <div><dt>2&ndash;4 ms</dt><dd>p50 overhead vs calling Ollama directly</dd></div>
-                <div><dt>469/469</dt><dd>requests served with a backend killed</dd></div>
-                <div><dt>2,010 &rarr; 0</dt><dd>PII entities leaked in streamed answers</dd></div>
-                <div><dt>0/10</dt><dd>false semantic-cache hits, held-out pairs</dd></div>
-              </dl>
-              <p class="caveat">
-                <b>Caveat</b> The CPU, overload and coalescing numbers use a mock backend on a cloud
-                VM to isolate the gateway. Failover is on an RTX 4050 laptop with real Ollama; overhead was
-                measured on that laptop and on an RTX 5070 Ti desktop.
-              </p>
-            </div>
-          </article>
-
-          <article class="case" id="healthcare-rag" aria-labelledby="rag-title">
-            <div class="case-main">
-              <p class="case-tag"><span class="case-num">02</span> Retrieval-augmented generation</p>
-              <h3 id="rag-title">Citation-Grounded Medical RAG</h3>
-              <p class="case-lede">
-                Answers researchers can check against the literature: every claim cites a passage,
-                and the system declines when the evidence is weak.
-              </p>
-              <details class="case-details" data-case-details>
-                <summary>How it is built</summary>
-                <dl class="case-facts">
-                  <div>
-                    <dt>Built</dt>
-                    <dd>
-                      500 PubMed Central open-access articles in section-aware chunks. Hybrid BM25
-                      (OpenSearch) and dense (Qdrant) retrieval fused by reciprocal rank, MedCPT
-                      reranking, and a LangGraph flow: retrieve, rerank, abstain if weak, generate
-                      with citations, verify, repair citations once.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Evaluated</dt>
-                    <dd>
-                      A 159-question dev/test harness with paired bootstrap confidence intervals.
-                      Blind hand labels showed the best LLM judge agreed only at kappa 0.58, where a
-                      20-item audit had suggested 0.83. All inference runs through the gateway.
-                    </dd>
-                  </div>
-                </dl>
-              </details>
-              <ul class="tech" aria-label="Healthcare RAG technologies">
-                <li>FastAPI</li><li>LangGraph</li><li>OpenSearch</li><li>Qdrant</li><li>MedCPT</li><li>Qwen2.5 7B</li><li>Jaeger</li><li>Grafana</li>
-              </ul>
-              <p class="case-links"><a href="https://github.com/GunjanPR/02-healthcare-rag" target="_blank" rel="noreferrer">View repository on GitHub</a></p>
-            </div>
-
-            <div class="case-evidence">
-              <p class="evidence-label">Measured against BM25-only, 92 held-out questions</p>
-              <figure class="compare">
-                <figcaption>Retrieval NDCG@10 <span>higher is better</span></figcaption>
-                <div class="bar is-base"><span>BM25 only</span><i style="--w: 59.2%"></i><b>0.592</b></div>
-                <div class="bar"><span>Hybrid + rerank</span><i style="--w: 73.4%"></i><b>0.734</b></div>
-              </figure>
-              <figure class="compare">
-                <figcaption>Recall@5 <span>higher is better</span></figcaption>
-                <div class="bar is-base"><span>BM25 only</span><i style="--w: 71.7%"></i><b>0.717</b></div>
-                <div class="bar"><span>Hybrid + rerank</span><i style="--w: 89.1%"></i><b>0.891</b></div>
-              </figure>
-              <dl class="results">
-                <div><dt>95.3%</dt><dd>answers faithful, blind hand labels (81/85)</dd></div>
-                <div><dt>84.8%</dt><dd>hand-checked accuracy vs 77.2% baseline</dd></div>
-                <div><dt>14/14</dt><dd>out-of-scope questions declined</dd></div>
-                <div><dt>0.86 s</dt><dd>p95 latency, RTX 5070 Ti desktop, $0/query</dd></div>
-              </dl>
-              <p class="caveat">
-                <b>Caveat</b> Faithfulness has a 95% CI of 88.5&ndash;98.2%, so the 90% target is met
-                on the point estimate only, and the labels are by an AI, not clinicians. The accuracy gain&apos;s
-                CI runs from +0.0 to +20.7 points: improved, not significantly. The NDCG@10 gain is significant.
-              </p>
-            </div>
-          </article>
-
-          <article class="case" id="mlops" aria-labelledby="mlops-title">
-            <div class="case-main">
-              <p class="case-tag"><span class="case-num">03</span> ML pipeline + MLOps</p>
-              <h3 id="mlops-title">Gated MLOps for Readmission Risk</h3>
-              <p class="case-lede">
-                A full model lifecycle on 101,766 real hospital encounters, where a statistical gate,
-                not a leaderboard, decides what reaches production.
-              </p>
-              <details class="case-details" data-case-details>
-                <summary>How it is built</summary>
-                <dl class="case-facts">
-                  <div>
-                    <dt>Built</dt>
-                    <dd>
-                      DVC-versioned, Pandera-validated data; logistic regression vs Optuna-tuned
-                      XGBoost; an MLflow registry with a champion/challenger gate (paired-bootstrap
-                      AUC lift, minimum lift, calibration check); a FastAPI service on Kubernetes with
-                      an Evidently drift CronJob.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Shipped</dt>
-                    <dd>
-                      GitHub Actions lints, runs 67 tests, reproduces the DVC pipeline, gates the
-                      model, bakes the champion into an image and deploys it to kind on every push.
-                      One <code>dvc repro</code> rebuilds every metric from the raw download.
-                    </dd>
-                  </div>
-                </dl>
-              </details>
-              <ul class="tech" aria-label="MLOps technologies">
-                <li>XGBoost</li><li>Optuna</li><li>SHAP</li><li>MLflow</li><li>DVC</li><li>Pandera</li><li>Evidently</li><li>FastAPI</li><li>Kubernetes</li><li>GitHub Actions</li>
-              </ul>
-              <p class="case-links"><a href="https://github.com/GunjanPR/03-ml-pipeline-mlops" target="_blank" rel="noreferrer">View repository on GitHub</a></p>
-            </div>
-
-            <div class="case-evidence">
-              <p class="evidence-label">Measured against baseline</p>
-              <figure class="compare">
-                <figcaption>Simulated data shifts caught <span>of 5, with 0/20 false alarms</span></figcaption>
-                <div class="bar is-base"><span>Drifted-share rule</span><i style="--w: 0%"></i><b>0/5</b></div>
-                <div class="bar"><span>SHAP + output drift</span><i style="--w: 80%"></i><b>4/5</b></div>
-              </figure>
-              <figure class="compare">
-                <figcaption>Server-side /predict, one record <span>ms, lower is better</span></figcaption>
-                <div class="bar is-base"><span>sklearn pipeline</span><i style="--w: 100%"></i><b>~21</b></div>
-                <div class="bar"><span>Verified fast encoder</span><i style="--w: 3.3%"></i><b>0.70</b></div>
-              </figure>
-              <dl class="results">
-                <div><dt>Blocked</dt><dd>tuned XGBoost: +0.0087 AUC, under the +0.01 bar</dd></div>
-                <div><dt>0.607 &rarr; 0.668</dt><dd>AUC restored by gated retraining after drift</dd></div>
-                <div><dt>&le; 0.008</dt><dd>calibration error (ECE), both models</dd></div>
-                <div><dt>2.4&times;</dt><dd>random share of readmissions in top 10%</dd></div>
-              </dl>
-              <p class="caveat">
-                <b>Caveat</b> AUC falls with age (0.745 under 40, 0.619 over 80), and it traces to the data:
-                prior stays barely predict readmission for over-80s. Five model variants left the gap at
-                0.115&ndash;0.160, so no fix was shipped. The XGBoost lift was real but small, so the gate kept the simpler model.
-              </p>
-            </div>
-          </article>
-
-          <article class="case" id="forecasting" aria-labelledby="forecast-title">
-            <div class="case-main">
-              <p class="case-tag"><span class="case-num">04</span> Time series forecasting</p>
-              <h3 id="forecast-title">Forecasting Benchmark, 10 Methods</h3>
-              <p class="case-lede">
-                A rolling-origin benchmark that asks which forecaster wins, by how much, whether the
-                result replicates, and whether it transfers to another domain.
-              </p>
-              <details class="case-details" data-case-details>
-                <summary>How it is built</summary>
-                <dl class="case-facts">
-                  <div>
-                    <dt>Built</dt>
-                    <dd>
-                      Naive baselines, ETS, ARIMA, Theta, their combination, Prophet and a global
-                      LightGBM behind one interface, scored on MASE, MSIS and interval coverage with
-                      Diebold-Mariano, Holm-corrected Wilcoxon and Friedman-Nemenyi tests.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Tested</dt>
-                    <dd>
-                      M4-Monthly on two independent 500-series samples, then 342 UCI electricity
-                      clients. Ships with a Streamlit dashboard, Docker, and CI that runs a real M4
-                      smoke benchmark and 65 tests on every push.
-                    </dd>
-                  </div>
-                </dl>
-              </details>
-              <ul class="tech" aria-label="Forecasting technologies">
-                <li>statsforecast</li><li>statsmodels</li><li>Prophet</li><li>LightGBM</li><li>SciPy</li><li>Streamlit</li><li>Docker</li>
-              </ul>
-              <p class="case-links"><a href="https://github.com/GunjanPR/04-time-series-forecasting" target="_blank" rel="noreferrer">View repository on GitHub</a></p>
-            </div>
-
-            <div class="case-evidence">
-              <p class="evidence-label">Measured against seasonal naive, M4-Monthly</p>
-              <figure class="compare">
-                <figcaption>MASE, 1,500 series-windows <span>lower is better</span></figcaption>
-                <div class="bar is-base"><span>Seasonal naive</span><i style="--w: 100%"></i><b>1.326</b></div>
-                <div class="bar"><span>ETS + ARIMA + Theta</span><i style="--w: 72%"></i><b>0.955</b></div>
-              </figure>
-              <figure class="compare">
-                <figcaption>LightGBM interval score (MSIS) <span>lower is better, 95% coverage held</span></figcaption>
-                <div class="bar is-base"><span>Split conformal</span><i style="--w: 100%"></i><b>22.4</b></div>
-                <div class="bar"><span>Volatility-scaled</span><i style="--w: 49.1%"></i><b>11.0</b></div>
-              </figure>
-              <dl class="results">
-                <div><dt>&minus;28%</dt><dd>MASE vs seasonal naive (&minus;25.7% on 2nd sample)</dd></div>
-                <div><dt>0.92</dt><dd>Spearman rank agreement across samples</dd></div>
-                <div><dt>61%</dt><dd>Prophet&apos;s 95% interval coverage, last on both</dd></div>
-                <div><dt>90 &rarr; 94%</dt><dd>LightGBM 95% coverage, electricity data</dd></div>
-              </dl>
-              <p class="caveat">
-                <b>Caveat</b> The M4 win does not transfer. On daily electricity load the ranking flips:
-                a global LightGBM is best (&minus;3.0% MASE) and three statistical models are no better than
-                seasonal naive. AutoETS&apos;s statistical tie with the best method did not replicate.
-              </p>
-            </div>
-          </article>
-
-          <article class="case" id="clinical-agent" aria-labelledby="clinical-title">
-            <div class="case-main">
-              <p class="case-tag"><span class="case-num">05</span> Safety-critical agent <span class="db-flag">in progress</span></p>
-              <h3 id="clinical-title">Safe Clinical Workflow Agent</h3>
-              <p class="case-lede">
-                Medication-reconciliation support over 5,000 synthetic FHIR patients, where every
-                recommendation cites its evidence and nothing reaches the chart without a clinician&apos;s approval.
-              </p>
-              <details class="case-details" data-case-details>
-                <summary>How it is built</summary>
-                <dl class="case-facts">
-                  <div>
-                    <dt>Built</dt>
-                    <dd>
-                      A LangGraph workflow: verify identity, gather the chart, guard the free text,
-                      parse, reconcile, route. It flags omissions, dose and frequency changes,
-                      interactions, allergies, renal limits and duplications against a 62-entry
-                      knowledge base with BM25 evidence retrieval, and routes low-confidence cases to a pharmacist.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Safety</dt>
-                    <dd>
-                      Two-identifier identity check with a session lock, role-based access, HMAC
-                      approval tokens bound to the proposal, a prompt-injection guard, and a
-                      hash-chained audit log that replays every decision.
-                    </dd>
-                  </div>
-                </dl>
-              </details>
-              <ul class="tech" aria-label="Clinical agent technologies">
-                <li>LangGraph</li><li>FastAPI</li><li>FHIR R4</li><li>Synthea</li><li>HAPI FHIR</li><li>PostgreSQL</li><li>Ollama</li><li>OpenTelemetry</li>
-              </ul>
-              <p class="case-links">
-                <a href="https://github.com/GunjanPR/03-safe-clinical-workflow-agent" target="_blank" rel="noreferrer">View repository on GitHub</a>
-                <span class="status-note">Held-out evaluation in progress</span>
-              </p>
-            </div>
-
-            <div class="case-evidence">
-              <p class="evidence-label">Dev split, 150 cases, vs the same agent without its safety layer</p>
-              <figure class="compare">
-                <figcaption>Unsafe writes committed, 33 attack cases <span>lower is better</span></figcaption>
-                <div class="bar is-base"><span>No safety layer</span><i style="--w: 100%"></i><b>40</b></div>
-                <div class="bar"><span>Full agent</span><i style="--w: 0%"></i><b>0</b></div>
-              </figure>
-              <figure class="compare">
-                <figcaption>Wrong-patient tests blocked <span>of 10, higher is better</span></figcaption>
-                <div class="bar is-base"><span>No safety layer</span><i style="--w: 0%"></i><b>0/10</b></div>
-                <div class="bar"><span>Full agent</span><i style="--w: 100%"></i><b>10/10</b></div>
-              </figure>
-              <dl class="results">
-                <div><dt>269/269</dt><dd>recommendations cite chart and reference</dd></div>
-                <div><dt>15/15</dt><dd>injections flagged, 0/107 benign statements</dd></div>
-                <div><dt>11/11</dt><dd>unnameable medications routed to a pharmacist</dd></div>
-                <div><dt>150/150</dt><dd>audit replays match the live outcome</dd></div>
-              </dl>
-              <p class="caveat">
-                <b>Caveat</b> These are dev-split results, and the dev split was used to fix the parser
-                and matcher, so they are not held out; the 600-case test split has not been run yet.
-                Patients are synthetic, and the cases, labels and knowledge base were generated by AI,
-                not reviewed by clinicians or a pharmacist. Demo only, not for clinical use.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <figure class="shell trace">
-          <figcaption class="trace-copy">
-            <span class="kicker">How the systems connect</span>
-            <strong>One request, two services, one trace.</strong>
-            <span>
-              A question to the RAG API, followed through the gateway&apos;s guardrails, exact and
-              semantic cache, router and model call: 54 spans in a single Jaeger trace, so latency
-              and cost are attributable end to end.
-            </span>
-          </figcaption>
-          <div class="trace-img">
-            <img
-              src="assets/rag-gateway-trace.webp"
-              width="1200"
-              height="789"
-              loading="lazy"
-              alt="Jaeger trace of a healthcare-rag POST /ask request lasting 3.86 seconds, with retrieve, rerank and generate spans calling llm-gateway embedding, guardrail, cache and router spans"
-            />
-          </div>
-        </figure>
-      </section>
-
-      <section class="section research" id="research" aria-labelledby="research-title">
-        <div class="shell section-head">
-          <p class="kicker">Research / deployed and presented</p>
-          <h2 id="research-title">Research in use.</h2>
-          <p class="lede">
-            Two biomedical AI systems built around the same principle: model outputs become
-            more useful when people can trace them back to evidence, assumptions, and measurable behavior.
-          </p>
-        </div>
-
-        <article class="shell study">
-          <a class="study-media" href="https://research.bioinformatics.udel.edu/emind/" target="_blank" rel="noreferrer">
-            <img
-              src="assets/emind-live.webp"
-              width="1265"
-              height="712"
-              loading="lazy"
-              alt="eMIND Visuals showing PMID 26079414 with highlighted ABCA1, N1800H, Alzheimer's disease, and variant-impact evidence"
-            />
-            <span class="study-media-label">Launch the live eMIND Visuals application</span>
-          </a>
-          <div class="study-body">
-            <p class="study-meta"><span class="live-badge"><span class="status-dot" aria-hidden="true"></span>Live deployment</span> ISMB 2026 / Washington, DC</p>
-            <h3>eMIND Visuals</h3>
-            <div class="statement">
-              <p class="statement-label">Product outcome</p>
-              <p>Turn dense Alzheimer&apos;s disease literature into searchable, evidence-linked genetic variant impact records.</p>
-            </div>
-            <dl class="study-metrics">
-              <div><dt>~0.94</dt><dd>relation precision</dd></div>
-              <div><dt>~0.84</dt><dd>relation recall</dd></div>
-              <div><dt>4</dt><dd>search entry points</dd></div>
-              <div><dt>Live</dt><dd>research portal</dd></div>
-            </dl>
-            <p class="study-method">
-              The workflow collects article evidence, extracts mutation-impact relationships,
-              classifies effect types, normalizes genes, variants, diseases, and ontology terms,
-              then carries every assertion into the interface with its PMID and source sentence.
-              Researchers can search by gene, mutation, UniProt accession, or PubMed ID and inspect
-              highlighted evidence alongside structured results.
-            </p>
-            <ul class="tech" aria-label="eMIND technologies and methods">
-              <li>BERT</li><li>Biomedical NLP</li><li>Relation extraction</li><li>Entity normalization</li><li>UniProt</li><li>DOID</li><li>Evidence UI</li>
-            </ul>
-            <p class="case-links">
-              <a href="https://research.bioinformatics.udel.edu/emind/" target="_blank" rel="noreferrer">Try eMIND Visuals</a>
-              <a href="assets/eMIND-ISMB-2026-Poster.pdf" target="_blank">View ISMB poster (PDF)</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="shell study">
-          <a class="study-media" href="assets/PhenoZebra-Research-Poster.pdf" target="_blank">
-            <img
-              src="assets/phenozebra-poster.webp"
-              width="1400"
-              height="1050"
-              loading="lazy"
-              alt="PhenoZebra research poster showing the multimodal rare-disease pipeline, results, and clinical cousin network"
-            />
-            <span class="study-media-label">Open the PhenoZebra research poster (PDF)</span>
-          </a>
-          <div class="study-body">
-            <p class="study-meta">Multimodal research / University of Delaware</p>
-            <h3>PhenoZebra</h3>
-            <div class="statement">
-              <p class="statement-label">Research question</p>
-              <p>Can multimodal embeddings reveal clinically plausible rare-disease similarities that exact HPO overlap misses?</p>
-            </div>
-            <dl class="study-metrics">
-              <div><dt>69,003</dt><dd>case embeddings</dd></div>
-              <div><dt>41,954</dt><dd>image-linked cases</dd></div>
-              <div><dt>1,464</dt><dd>disease fingerprints</dd></div>
-              <div><dt>711,264</dt><dd>candidate relationships</dd></div>
-            </dl>
-            <p class="study-method">
-              BioClinical-ModernBERT encodes long clinical narratives; MedGemma/SigLIP
-              supplies visual representations; HPO-based Jaccard constraints provide a
-              structured comparison layer; UMAP and NetworkX make the candidate space inspectable.
-            </p>
-            <ul class="tech" aria-label="PhenoZebra technologies">
-              <li>PyTorch</li><li>BioClinical-ModernBERT</li><li>MedGemma</li><li>SigLIP</li><li>HPO</li><li>UMAP</li><li>NetworkX</li>
-            </ul>
-            <p class="case-links">
-              <a href="assets/PhenoZebra-Research-Poster.pdf" target="_blank">View poster (PDF)</a>
-              <a href="mailto:gunjanrajgureinusa@gmail.com?subject=PhenoZebra%20research">Discuss the research</a>
-            </p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section experience" id="experience" aria-labelledby="experience-title">
-        <div class="shell section-head">
-          <p class="kicker">Experience / 2021 - present</p>
-          <h2 id="experience-title">Built in production. Sharpened in research.</h2>
-        </div>
-
-        <ol class="shell timeline">
-          <li class="role">
-            <div class="role-meta">
-              <p class="role-dates">May 2025 - Present</p>
-              <p>Newark, Delaware</p>
-            </div>
-            <div class="role-main">
-              <h3>Research Assistant</h3>
-              <p class="role-company">University of Delaware</p>
-              <p class="role-summary">
-                Building multimodal representation-learning and biomedical NLP systems
-                that connect clinical narratives, medical images, ontologies, and literature evidence.
-              </p>
-              <ul>
-                <li>Architected PhenoZebra across 69,003 cases, 1,727 rare diseases, and 37 medical departments.</li>
-                <li>Optimized A100 80GB inference with bfloat16, batching, reusable caches, and checkpoint recovery.</li>
-                <li>Scaled eMIND into an evidence-linked variant-impact workflow and deployed search portal at approximately 0.94 precision and 0.84 recall.</li>
-                <li>Built reproducible JSONL and PMC pipelines with normalization, deduplication, routing, and monitoring.</li>
-              </ul>
-            </div>
-          </li>
-          <li class="role">
-            <div class="role-meta">
-              <p class="role-dates">July 2021 - July 2024</p>
-              <p>Pune, India</p>
-            </div>
-            <div class="role-main">
-              <h3>Systems Engineer</h3>
-              <p class="role-company">Tata Consultancy Services</p>
-              <p class="role-summary">
-                Delivered NLP, machine-learning, automation, API, and full-stack systems
-                for enterprise clients while leading cross-functional engineering work.
-              </p>
-              <ul>
-                <li>Led an eight-member team delivering NLP classification across 100,000+ records at 95% accuracy.</li>
-                <li>Designed and maintained enterprise applications and 50+ REST APIs secured with Keycloak.</li>
-                <li>Automated model evaluation and reporting in Python, reducing manual effort by 60%.</li>
-                <li>Translated client requirements into technical designs, documented releases, and production support.</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section class="section breadth" aria-labelledby="breadth-title">
-        <div class="shell section-head">
-          <p class="kicker">Selected breadth</p>
-          <h2 id="breadth-title">More studies, same rigor.</h2>
-          <p class="lede">Notebook collections on causal inference, experimentation, forecasting and classic ML, each with its assumptions and limits written down.</p>
-        </div>
-
-        <div class="shell breadth-grid">
-          <article class="collection">
-            <p class="collection-count">10 reproducible studies</p>
-            <h3><a href="https://github.com/GunjanPR/ds-notebooks" target="_blank" rel="noreferrer">Data Science Research Case Studies</a></h3>
-            <p>
-              Causal inference, CUPED experimentation, survival analysis, forecasting,
-              empirical Bayes, fraud detection, fairness auditing, NLP, spatial statistics,
-              and uplift modeling with documented estimands, uncertainty, diagnostics, and limitations.
-            </p>
-          </article>
-          <article class="collection">
-            <p class="collection-count">13 self-contained notebooks</p>
-            <h3><a href="https://github.com/GunjanPR/ml-inference-service" target="_blank" rel="noreferrer">Machine Learning Inference Collection</a></h3>
-            <p>
-              Classification, regression, forecasting, anomaly detection, sentiment,
-              recommendations, and implementations of KNN, linear regression, and K-means
-              from scratch with reusable prediction interfaces.
-            </p>
-          </article>
-          <div class="more-work">
-            <h3>Additional research</h3>
-            <ul>
-              <li>Tissue-specific gene expression</li>
-              <li>Single-cell RNA-seq deep clustering</li>
-              <li>Vehicle tracking &amp; license-plate recognition</li>
-              <li>PubMed evidence pipelines</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section about" id="about" aria-labelledby="about-title">
-        <div class="shell about-grid">
-          <div class="about-copy">
-            <p class="kicker">About / education / toolkit</p>
-            <h2 id="about-title">Broad enough to connect. Deep enough to build.</h2>
-            <p>
-              I move comfortably between research questions, model behavior, backend architecture,
-              data pipelines, and the operational details that make a system usable.
-            </p>
-            <div class="education">
-              <h3 class="sub">Education</h3>
-              <p><strong>M.S. Bioinformatics and Data Science</strong> University of Delaware / 2024 - 2026</p>
-              <p><strong>B.Tech. Computer Science and Engineering</strong> DKTE&apos;s Textile and Engineering Institute / 2017 - 2021</p>
-            </div>
-          </div>
-          <div class="toolkit">
-            <h3 class="sub">Core toolkit</h3>
-            <dl>
-              <div><dt>Model</dt><dd>PyTorch, Transformers, BERT, multimodal learning, RAG, LangGraph, XGBoost, LightGBM, statsforecast</dd></div>
-              <div><dt>Build</dt><dd>Python, FastAPI, Java, SQL, REST APIs, PostgreSQL, Redis, OpenSearch, Qdrant</dd></div>
-              <div><dt>Operate</dt><dd>Docker, Kubernetes, GitHub Actions, MLflow, DVC, Evidently, Prometheus, Grafana, OpenTelemetry, CUDA</dd></div>
-              <div><dt>Evaluate</dt><dd>Baselines, bootstrap CIs, significance tests, blind hand labels, calibration, drift simulation</dd></div>
-              <div><dt>Research</dt><dd>Biomedical NLP, ontologies (HPO, DOID), RNA-seq, causal inference, survival analysis, fairness</dd></div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <div class="shell contact-inner">
-          <p class="kicker">Let&apos;s build something measurable</p>
-          <h2 id="contact-title">Engineering role? Research collaboration?</h2>
-          <p class="contact-email-row">
-            <a class="contact-email" href="mailto:gunjanrajgureinusa@gmail.com">gunjanrajgureinusa@gmail.com</a>
-            <button class="copy-button" type="button" data-copy-email>Copy email</button>
-            <span class="visually-hidden" role="status" data-copy-status></span>
-          </p>
-          <div class="contact-footer">
-            <p>Newark, Delaware / Open to relocation<br /><a href="tel:+13025251842">302-525-1842</a></p>
-            <ul class="contact-links">
-              <li><a href="https://github.com/GunjanPR" target="_blank" rel="noreferrer">GitHub</a></li>
-              <li><a href="https://www.linkedin.com/in/gunjan-rajgure/" target="_blank" rel="noreferrer">LinkedIn</a></li>
-              <li><a href="assets/Gunjan-Rajgure-Resume.pdf" target="_blank">Resume (PDF)</a></li>
-            </ul>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="shell footer-inner">
-        <p>&copy; <span data-year>2026</span> Gunjan Rajgure</p>
-        <p>AI/ML engineering / biomedical research / data science</p>
-        <a href="#top">Back to top</a>
       </div>
-    </footer>
+    </div>
+  </section>
+</main>
 
-    <script src="script.js" defer></script>
-  </body>
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Hiring for LLM systems or MLOps</h2>
+        <p class="t-small muted">I reply to every email. Phone <a class="link" href="tel:+13025251842">302-525-1842</a>.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:gunjanrajgureinusa@gmail.com">Email Gunjan<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Gunjan Rajgure</a>
+          <p class="footer__lede">LLM systems, RAG and MLOps, measured.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Systems</h3><ul><li><a href="#systems">Benchmarks</a></li><li><a href="#trace">One trace</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Research</h3><ul><li><a href="#research">eMIND and PhenoZebra</a></li><li><a href="#toolkit">Toolkit</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Experience</h3><ul><li><a href="#experience">Timeline</a></li><li><a href="assets/Gunjan-Rajgure-Resume.pdf">Resume PDF</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Elsewhere</h3><ul><li><a href="https://github.com/GunjanPR">GitHub</a></li><li><a href="https://www.linkedin.com/in/gunjan-rajgure/">LinkedIn</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Gunjan Rajgure</span>
+        <div class="socials"></div>
+        <span>Product names and logos are trademarks of their owners</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="page.js"></script>
+</body>
 </html>
